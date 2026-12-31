@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<!--
+Mudslingers Concrete LLC, Moses Lake WA. Spec demo by Foresight Productions.
+Idea: the name says mess, the promise says no mess. The page opens under rough wet concrete, and two passes later there is not a drop of it on their finished patio.
+Motion verb: trowel. Straight-edge passes do every change on the page. Nothing fades up.
+Signature moment: the pass that takes the rough pour flat and leaves their own promise pressed into the wet slab.
+Material: a rough fresh pour, stones, sand and paste, lit from one low side, then troweled in a small shader with grain cut from their own walkway, over their real oxblood patio.
+Helps the business: the first message already says what, which finish, how big and where, and the slope question is answered before the phone rings.
+Fonts: Sigmar One for the big lines, Gabarito for everything else.
+Color: wet gray, dry pale gray, and the oxblood of their own patio as the only color.
+Palette: ink oklch(.23 .012 250), wet oklch(.45 .01 240), dry oklch(.9 .005 230), chalk oklch(.965 .004 230), oxblood oklch(.35 .09 14), blush oklch(.93 .02 20).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mudslingers Concrete | Stamped Patios, Driveways, Foundations, Moses Lake</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Stamped patios, driveways, foundations and block walls in Moses Lake and the Columbia Basin. 20+ years in the trade, free estimates. Call (509) 750-0011.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#e3e6e7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mudslingers Concrete">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-mudslingers/">
+<meta property="og:title" content="Mudslingers Concrete | Stamped Patios, Driveways, Foundations, Moses Lake">
+<meta property="og:description" content="Stamped patios, driveways, foundations and block walls in Moses Lake and the Columbia Basin. 20+ years in the trade, free estimates. Call (509) 750-0011.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-mudslingers/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mudslingers Concrete, the front page">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mudslingers Concrete | Stamped Patios, Driveways, Foundations, Moses Lake">
+<meta name="twitter:description" content="Stamped patios, driveways, foundations and block walls in Moses Lake and the Columbia Basin. 20+ years in the trade, free estimates. Call (509) 750-0011.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-mudslingers/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..800&family=Sigmar+One&display=swap">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="preload" as="image" type="image/avif" href="assets/rough-t.avif" media="(max-aspect-ratio:1/1)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="assets/rough-w.avif" media="not all and (max-aspect-ratio:1/1)" fetchpriority="high">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='cine'</script>
+<style>
+.stage{position:relative;overflow:clip;background:var(--ox);color:var(--blush);display:flex;flex-direction:column}
+.patio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+#mud{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;visibility:hidden}
+.lay{position:absolute;inset:0;z-index:3;pointer-events:none}
+h1{position:absolute;left:0;right:0;top:calc((100svh - var(--band))*.47);translate:0 -50%;text-align:center;font:400 var(--fs)/.98 var(--head);letter-spacing:-.015em;color:var(--blush)}
+h1 span{display:block}h1 .s{font-size:.62em;margin-top:.12em}
+.say{position:absolute;left:var(--pad);bottom:clamp(4.5rem,13svh,8rem);margin:0;font:400 var(--fp)/1.02 var(--head);letter-spacing:-.015em}.say span{display:block;width:max-content}
+.flat .say{color:oklch(.33 .012 250)}.clean .say{color:var(--blush)}
+.band{position:relative;z-index:4;margin-top:auto;background:var(--dry);color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:1rem 3rem;min-height:var(--band);padding:1rem var(--pad)}
+.band p{margin:0;font-weight:600;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.25;max-width:31em}.band div{display:flex;gap:10px;flex:none}
+:root{--band:124px;--fs:min(8.1vw,15.2svh);--fp:min(9vw,17.4svh)}
+@media (max-aspect-ratio:1/1){:root{--band:200px;--fs:min(12.1vw,8.8svh);--fp:min(11.6vw,8.4svh)}.band{flex-direction:column;align-items:stretch;justify-content:center;gap:.9rem}.band div .btn{flex:1;padding:0 .5rem}.say{bottom:calc(96px + 5svh)}h1 .s{font-size:.7em}}
+@media (max-width:360px){.band .btn{font-size:1rem}}
+/* the film */
+.cine #top{height:330svh}.cine .stage{position:sticky;top:0;height:100svh}.rough{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.gl .rough{visibility:hidden}
+.cine .flat,.cine .clean{visibility:hidden}
+.gl #mud{visibility:visible}.gl .flat .say{color:transparent}
+html:not(.gl) .flat{background:oklch(.76 .006 235)}
+/* the still page: the rough pour, then the promise on the patio under it */
+html:not(.cine) .stage{height:auto}html:not(.cine) .first{height:100svh;position:relative;display:flex;flex-direction:column}
+html:not(.cine) .flat{display:none}html:not(.cine) .clean{position:relative;inset:auto;z-index:3;padding:clamp(3rem,10svh,7rem) var(--pad)}html:not(.cine) .clean .say{position:static}html:not(.cine) #mud{display:none}
+.first{display:contents}
+/* plan: one sentence with holes in it */
+.plan{background:var(--dry);padding:clamp(3rem,10svh,6.5rem) var(--pad) clamp(3rem,9svh,6rem)}
+.mad{font:600 clamp(1.75rem,4.3vw,4.1rem)/1.42 var(--body);letter-spacing:-.02em;margin:1.4rem 0 0;max-width:23em}
+.mad select,.mad input{font:inherit;line-height:1.1;color:var(--ox);background:none;border:0;border-bottom:4px solid var(--ox);border-radius:0;padding:0 .1em;height:1.3em;min-height:44px;letter-spacing:inherit;max-width:100%;cursor:pointer;field-sizing:content;appearance:none;-webkit-appearance:none;text-overflow:ellipsis}
+.mad select{padding-right:.72em;background:linear-gradient(45deg,transparent 50%,var(--ox) 50%) right .3em top 58%/.2em .2em no-repeat,linear-gradient(-45deg,transparent 50%,var(--ox) 50%) right .12em top 58%/.2em .2em no-repeat}
+.mad input[type=number]{width:2.1em;text-align:center;cursor:text;-moz-appearance:textfield}.mad input[type=text]{width:7.4em;min-width:4em;cursor:text}.mad ::placeholder{color:var(--ox);opacity:.8}
+.mad option{font-size:1rem;color:var(--ink);background:var(--chalk)}.mad .nb{white-space:nowrap}
+.got{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(1.4rem,3.4vw,3.4rem);margin-top:clamp(1.8rem,5svh,3.4rem);align-items:start}
+.shot{position:relative;margin:0;background:var(--wet);aspect-ratio:3/2;overflow:clip}.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 100% 0 0);transition:clip-path 0s .55s}.shot img.on{clip-path:inset(0);z-index:1;transition:clip-path .55s var(--out)}.shot p{position:absolute;inset:auto auto 0 0;z-index:2;margin:0;background:var(--dry);padding:.5rem .9rem .1rem 0;font-weight:600}
+.shot.none p{inset:0;background:none;color:var(--chalk);display:grid;place-items:center;text-align:center;padding:2rem;font-size:1.3rem}
+.fall svg{display:block;width:100%;height:auto;margin:0 0 .6rem}.fall h3{font-size:clamp(1.5rem,2.3vw,2.1rem)}.fall p{margin:.5rem 0 1.2rem;max-width:34em}
+.send{display:flex;flex-wrap:wrap;gap:10px}
+/* work */
+.jobs{background:var(--chalk)}.jobs figure{margin:0}.jobs img{display:block;width:100%;height:auto}.jobs figcaption{padding:.8rem 0 0;max-width:34em}.jobs h3{font-size:clamp(1.45rem,2.2vw,2.1rem)}.jobs figcaption p{margin:.25rem 0 0}
+.gray{display:grid;grid-template-columns:1.62fr 1fr;gap:clamp(12px,1.6vw,26px);padding:clamp(3rem,9svh,6rem) var(--pad) 0}.gray h2{grid-column:1/-1;margin-bottom:.4em}
+.gray .big img{aspect-ratio:1.18;object-fit:cover}.gray .sm img{aspect-ratio:.96;object-fit:cover}.gray .steps img{object-position:50% 0}
+.red{margin:clamp(2.4rem,7svh,5rem) 0 0!important}.red figcaption,.fnd figcaption{padding:.9rem var(--pad) 0}.fnd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);align-items:end;gap:2rem;padding:clamp(2.4rem,7svh,5rem) 0 clamp(3rem,9svh,6rem)}.fnd figcaption{order:-1;padding-right:0}
+/* the mix */
+.mix{background:var(--wet);color:var(--chalk);padding:clamp(3rem,10svh,7rem) var(--pad) calc(clamp(3rem,10svh,7rem) + 2vw);clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - 2vw))}
+.mix .n{font:400 clamp(2.5rem,7.6vw,7.4rem)/1.02 var(--head);letter-spacing:-.02em;margin:0;text-wrap:balance}.mix .n span{white-space:nowrap}.mix .n+p{margin:1.4rem 0 0}.mix p{max-width:44em;font-size:clamp(1.15rem,1.5vw,1.35rem)}.mix h2{font-size:clamp(1.6rem,2.6vw,2.4rem);margin-bottom:1rem}
+.edge{padding:.9rem var(--pad) 0;font-weight:600;max-width:46em;margin:0}
+/* list */
+.list{padding:clamp(2.6rem,8svh,5.5rem) var(--pad) clamp(3rem,9svh,6rem)}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem clamp(1.6rem,4vw,4.4rem);margin-top:1.8rem}
+.cols h3{font-size:clamp(1.5rem,2.2vw,2.1rem);padding-bottom:.7rem;border-bottom:4px solid var(--ink)}.cols ul{list-style:none;margin:.5rem 0 .6rem;padding:0;line-height:1.75}.cols a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;margin-right:1.2rem}
+.ask{background:var(--dry);padding:clamp(3rem,9svh,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1.6rem 5vw}
+/* contact */
+.go{background:var(--ox);color:var(--blush);padding:clamp(3rem,10svh,6.5rem) var(--pad) clamp(3rem,8svh,5rem);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:2.4rem clamp(2rem,6vw,7rem)}
+.go h2{font-size:clamp(2.7rem,7vw,7rem);grid-column:1/-1}.go .num{display:inline-flex;align-items:center;min-height:52px;font:400 clamp(2.1rem,4.4vw,4rem)/1 var(--head);text-decoration:none;white-space:nowrap;letter-spacing:-.01em}.go .num:hover{text-decoration:underline}.go p{margin:.7rem 0 0}.go address{font-style:normal}.go address a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.go .mail{font-size:clamp(.94rem,1.2vw,1.15rem)}
+@media (max-width:900px){.got,.go,.ask{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr);gap:1.8rem}.cols ul{line-height:1.5;columns:2;column-gap:1.2rem}.cols li{break-inside:avoid;padding:.16rem 0}.fnd{grid-template-columns:minmax(0,1fr);gap:0}.fnd figcaption{order:0;padding-right:var(--pad)}}
+@media (max-width:640px){.gray{grid-template-columns:minmax(0,1fr)}.gray .big{display:none}.gray .big img{aspect-ratio:4/3;object-fit:cover}.gray .sm img{aspect-ratio:1.4}.gray h3{font-size:1.25rem}.mad{line-height:1.5}.red img,.fnd img{aspect-ratio:4/3;object-fit:cover}}
+</style>
+<link rel="canonical" href="https://foresight-productions.github.io/fp-demo-mudslingers/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","LocalBusiness","GeneralContractor"],"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business","name":"Mudslingers Concrete LLC","description":"Stamped patios, driveways, foundations and block walls in Moses Lake and the Columbia Basin. 20+ years in the trade, free estimates. Call (509) 750-0011.","url":"https://mudslingersconcrete.com/","telephone":"+1-509-750-0011","email":"javieralvarado@mudslingersconcretellc.com","image":"https://foresight-productions.github.io/fp-demo-mudslingers/assets/og.jpg","address":{"@type":"PostalAddress","streetAddress":"3426 Citation Rd. NE Suite #5","addressLocality":"Moses Lake","addressRegion":"WA","postalCode":"98837","addressCountry":"US"},"areaServed":["Moses Lake","Columbia Basin"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"08:00","closes":"12:00"}],"sameAs":["https://www.facebook.com/Mudslingers-Concrete-LLC-108147924843059/"],"makesOffer":[{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-1"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-2"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-3"}},{"@type":"Offer","itemOffered":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-4"}}]},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-1","name":"Stamped concrete","description":"Stamped patios, pool decks and walkways with slate textures, color and borders.","url":"https://foresight-productions.github.io/fp-demo-mudslingers/stamped-concrete/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-2","name":"Driveways and walkways","description":"New driveways, driveway repair, walkways, curbs and gutters.","url":"https://foresight-productions.github.io/fp-demo-mudslingers/driveways/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-3","name":"Foundations","description":"Foundation walls, monolithic slabs, caissons and foundation repair.","url":"https://foresight-productions.github.io/fp-demo-mudslingers/foundations/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business"}},{"@type":"Service","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#service-4","name":"Walls and steps","description":"Block walls, retaining walls, steps and stone veneer.","url":"https://foresight-productions.github.io/fp-demo-mudslingers/walls-and-steps/","provider":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business"}},{"@type":"WebSite","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#website","url":"https://foresight-productions.github.io/fp-demo-mudslingers/","name":"Mudslingers Concrete LLC","publisher":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business"}},{"@type":"WebPage","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#page","url":"https://foresight-productions.github.io/fp-demo-mudslingers/","name":"Mudslingers Concrete | Stamped Patios, Driveways, Foundations, Moses Lake","description":"Stamped patios, driveways, foundations and block walls in Moses Lake and the Columbia Basin. 20+ years in the trade, free estimates. Call (509) 750-0011.","isPartOf":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#website"},"about":{"@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#business"}},{"@type":"FAQPage","@id":"https://foresight-productions.github.io/fp-demo-mudslingers/#questions","mainEntity":[{"@type":"Question","name":"Will my concrete crack?","acceptedAnswer":{"@type":"Answer","text":"All concrete can crack as it dries and moves. We pour 4 inches thick with a 6 1/2 sack, 4500 psi mix and cut control joints close together, so any crack has a straight line to follow instead of wandering across the slab."}},{"@type":"Question","name":"How much should a patio slope?","acceptedAnswer":{"@type":"Answer","text":"We recommend 2%, always away from the house. That is about a quarter inch for every foot. A 1% slope is common under a cover, but in our experience it can leave a puddle near the edge."}},{"@type":"Question","name":"What finishes can I choose from?","acceptedAnswer":{"@type":"Answer","text":"Stamped concrete, exposed aggregate and sand finish, along with plain concrete and custom decorative work. The gray and red patios on this page are both stamped."}},{"@type":"Question","name":"Do you give free estimates?","acceptedAnswer":{"@type":"Answer","text":"Yes, estimates are free. Call (509) 750-0011 or send the size, the finish and the address, and we will set up a time to look at it."}},{"@type":"Question","name":"Do you only do houses?","acceptedAnswer":{"@type":"Answer","text":"No. Mudslingers Concrete works on homes and commercial jobs in Moses Lake and the Columbia Basin, from a walkway to a full foundation."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<nav id="nav" aria-label="Main"><a class="brand" href="#top">Mudslingers Concrete</a>
+ <div class="nav-links" id="menu"><a href="#plan">Plan a slab</a><a href="#jobs">Our work</a><a href="#mix">The mix</a><a href="#list">What we pour</a><a href="about/">About</a><a class="tel" href="tel:+15097500011">(509) 750-0011</a></div>
+ <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</nav>
+<main id="main">
+<section id="top">
+ <div class="stage">
+  <picture class="patio"><source type="image/avif" media="(max-aspect-ratio:1/1)" srcset="assets/herom-1000.avif"><source type="image/webp" media="(max-aspect-ratio:1/1)" srcset="assets/herom-1000.webp"><source type="image/avif" srcset="assets/hero-1200.avif 1200w, assets/hero-2000.avif 2000w" sizes="100vw"><img src="assets/hero-2000.webp" srcset="assets/hero-1200.webp 1200w, assets/hero-2000.webp 2000w" sizes="100vw" width="2000" height="1313" alt="A finished stamped concrete patio in deep oxblood red with a darker smooth border"></picture>
+  <canvas id="mud" aria-hidden="true"></canvas>
+  <div class="first">
+   <div class="lay l1"><picture><source type="image/avif" media="(max-aspect-ratio:1/1)" srcset="assets/rough-t.avif"><source type="image/webp" media="(max-aspect-ratio:1/1)" srcset="assets/rough-t.webp"><source type="image/avif" srcset="assets/rough-w.avif"><img class="rough" src="assets/rough-w.webp" width="1920" height="1200" fetchpriority="high" alt=""></picture><h1><span>Mudslingers</span> <span class="s">is just the name.</span></h1></div>
+   <div class="band"><p>Stamped patios, driveways, foundations and block walls. Moses Lake and the Columbia Basin.</p><div><a class="btn" href="tel:+15097500011">Call (509) 750-0011</a><a class="btn line" href="#plan">Plan a slab</a></div></div>
+  </div>
+  <div class="lay flat" aria-hidden="true"><p class="say"><span>No Concrete</span> <span>Mess, Spills</span> <span>or Splatters</span></p></div>
+  <div class="lay clean"><p class="say"><span>No Concrete</span> <span>Mess, Spills</span> <span>or Splatters</span></p></div>
+ </div>
+</section>
+
+<section class="plan" id="plan">
+ <h2>Fill in the slab</h2>
+ <p class="mad" id="mad">I want <select id="what" aria-label="What are we pouring?"><option value="a patio">a patio</option><option value="a driveway">a driveway</option><option value="a walkway">a walkway</option><option value="steps">steps</option><option value="a pool deck">a pool deck</option><option value="a block wall">a block wall</option><option value="a foundation">a foundation</option><option value="a repair">a repair</option></select> <span id="fin">with <select id="how" aria-label="Which finish?"><option value="a stamped gray finish">a stamped gray finish</option><option value="a stamped red finish">a stamped red finish</option><option value="a plain gray finish">a plain gray finish</option><option value="an exposed aggregate finish">exposed aggregate</option><option value="a sand finish">a sand finish</option><option value="a finish I have not picked yet">I don't know what finish</option></select></span>, <span class="nb">about <input id="a" type="number" inputmode="numeric" min="1" max="400" value="12" aria-label="Feet out from the house"> feet</span> <span class="nb">by <input id="b" type="number" inputmode="numeric" min="1" max="999" value="20" aria-label="Feet along the house"> feet,</span> <span class="nb">in <input id="town" type="text" placeholder="Moses Lake" autocomplete="address-level2" aria-label="Your town">.</span></p>
+ <div class="got">
+  <figure class="shot" id="shot"><img class="on" data-k="gray" src="assets/ashlar-1200.webp" width="1200" height="713" loading="lazy" decoding="async" alt="Gray stamped concrete in an ashlar slate pattern, with smooth rounded steps"><img data-k="red" src="assets/ox-1200.webp" width="1200" height="609" loading="lazy" decoding="async" alt="Oxblood red stamped patio beside a house"><img data-k="plain" src="assets/path-1200.webp" width="1200" height="984" loading="lazy" decoding="async" alt="Plain gray concrete walkway curving past a rock bed"><img data-k="found" src="assets/found-1200.webp" width="1200" height="609" loading="lazy" decoding="async" alt="Fresh concrete foundation walls for a duplex"><img data-k="steps" src="assets/steps-800.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Three rounded concrete steps above a stamped patio"><p id="cap">Ours, in slate gray.</p></figure>
+  <div class="fall">
+   <svg viewBox="0 0 600 74" role="img" aria-label="A line drawn at a true two percent slope under a level line"><path d="M0 14H600" stroke="oklch(.55 .01 240)" stroke-width="2" stroke-dasharray="3 7"/><path d="M0 14L600 26V56H0Z" fill="oklch(.45 .01 240)"/></svg>
+   <h3 id="fh">It will drop about 3 inches</h3>
+   <p id="ft">Concrete by a house should lean away from it. We recommend 2%, drawn above at its true angle. Over 12 feet that is about 3 inches, enough to keep a puddle off the far edge.</p>
+   <div class="send"><a class="btn" href="#contact" id="put">Put this in the form</a><a class="btn line" href="https://wa.me/15097500011" id="wa" rel="noopener">Send it on WhatsApp</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="jobs" id="jobs">
+ <div class="gray"><h2>Go ahead, look for a splatter</h2>
+  <figure class="big"><picture><source type="image/avif" srcset="assets/ashlar-600.avif 600w, assets/ashlar-1200.avif 1200w, assets/ashlar-1900.avif 1900w" sizes="(max-width:640px) 90vw, 58vw"><img src="assets/ashlar-1900.webp" srcset="assets/ashlar-600.webp 600w, assets/ashlar-1200.webp 1200w, assets/ashlar-1900.webp 1900w" sizes="(max-width:640px) 90vw, 58vw" width="1900" height="1128" loading="lazy" decoding="async" alt="A slate gray stamped patio in an ashlar pattern, still damp, with a smooth low wall and rounded corner steps"></picture><figcaption><h3>Slate gray, ashlar slate</h3><p>One pour, pressed to read as cut stone. The low wall and the corner steps are troweled smooth.</p></figcaption></figure>
+  <figure class="sm steps"><picture><source type="image/avif" srcset="assets/steps-400.avif 400w, assets/steps-800.avif 800w" sizes="(max-width:640px) 90vw, 35vw"><img src="assets/steps-800.webp" srcset="assets/steps-400.webp 400w, assets/steps-800.webp 800w" sizes="(max-width:640px) 90vw, 35vw" width="1200" height="1500" loading="lazy" decoding="async" alt="Three rounded gray concrete steps coming down from a white door to a stamped patio"></picture><figcaption><h3>Steps with no corners</h3><p>Three rounds down to the patio.</p></figcaption></figure>
+ </div>
+ <figure class="red"><picture><source type="image/avif" srcset="assets/ox-600.avif 600w, assets/ox-1200.avif 1200w, assets/ox-2000.avif 2000w" sizes="100vw"><img src="assets/ox-2000.webp" srcset="assets/ox-600.webp 600w, assets/ox-1200.webp 1200w, assets/ox-2000.webp 2000w" sizes="100vw" width="2000" height="1016" loading="lazy" decoding="async" alt="A wide oxblood red stamped patio with a dark smooth border behind a cream house"></picture><figcaption><h3>Oxblood, with a border</h3><p>Slate texture in the middle, a smooth dark band around it, and one soft corner by the lawn.</p></figcaption></figure>
+ <figure class="fnd"><picture><source type="image/avif" srcset="assets/found-600.avif 600w, assets/found-1200.avif 1200w, assets/found-2000.avif 2000w" sizes="(max-width:900px) 100vw, 66vw"><img src="assets/found-2000.webp" srcset="assets/found-600.webp 600w, assets/found-1200.webp 1200w, assets/found-2000.webp 2000w" sizes="(max-width:900px) 100vw, 66vw" width="2000" height="1016" loading="lazy" decoding="async" alt="Concrete foundation walls for a duplex on a rocky lot near the water"></picture><figcaption><h3>And the part nobody sees</h3><p>Foundation walls for a duplex, anchor bolts in, ready for a framer.</p><p><a class="go-link" href="foundations/">Foundations</a></p></figcaption></figure>
+</section>
+
+<section class="mix" id="mix">
+ <h2 class="n"><span>4 inches thick.</span> <span>6 1/2 sack.</span> <span>4500 psi.</span></h2>
+ <p>That is our standard mix, stronger on purpose so it is less likely to crack. All concrete moves, so we also cut the control joints close together. They give a crack a straight place to go, where you will not notice it.</p>
+ <p><a class="go-link" href="how-we-pour/">How we pour, start to finish</a></p>
+</section>
+<p class="edge">The edge above leans 2%. So should your patio.</p>
+
+<section class="list" id="list"><h2>Everything we pour</h2>
+ <div class="cols">
+  <div><h3>To show off</h3><ul><li>Stamped concrete</li><li>Exposed aggregate</li><li>Sand finish</li><li>Patios</li><li>Pool decks and copings</li><li>Fountains</li><li>Fireplaces and BBQs</li><li>Stone veneer</li></ul><a href="stamped-concrete/">Stamped concrete</a></div>
+  <div><h3>To drive on</h3><ul><li>Driveways</li><li>Driveway repair</li><li>Walkways</li><li>Slabs on grade</li><li>Curbs and gutters</li><li>Flatwork</li></ul><a href="driveways/">Driveways and walkways</a></div>
+  <div><h3>To hold things up</h3><ul><li>Foundations</li><li>Foundation repair</li><li>Block walls</li><li>Retaining walls</li><li>Caissons</li><li>Forms and rebar</li><li>Grading and digging</li></ul><a href="foundations/">Foundations</a><a href="walls-and-steps/">Walls and steps</a></div>
+ </div>
+</section>
+
+<section class="ask" id="questions"><h2>Before we pour</h2><div>
+<details class="qa"><summary>Will my concrete crack?</summary><p>All concrete can crack as it dries and moves. We pour 4 inches thick with a 6 1/2 sack, 4500 psi mix and cut control joints close together, so any crack has a straight line to follow instead of wandering across the slab.</p></details>
+<details class="qa"><summary>How much should a patio slope?</summary><p>We recommend 2%, always away from the house. That is about a quarter inch for every foot. A 1% slope is common under a cover, but in our experience it can leave a puddle near the edge.</p></details>
+<details class="qa"><summary>What finishes can I choose from?</summary><p>Stamped concrete, exposed aggregate and sand finish, along with plain concrete and custom decorative work. The gray and red patios on this page are both stamped.</p></details>
+<details class="qa"><summary>Do you give free estimates?</summary><p>Yes, estimates are free. Call (509) 750-0011 or send the size, the finish and the address, and we will set up a time to look at it.</p></details>
+<details class="qa"><summary>Do you only do houses?</summary><p>No. Mudslingers Concrete works on homes and commercial jobs in Moses Lake and the Columbia Basin, from a walkway to a full foundation.</p></details>
+</div></section>
+
+<section class="go" id="contact"><h2>Throw it at us.</h2>
+ <form class="ask-form" id="form" novalidate><label>Your name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label class="w">The job<textarea id="jobbox" name="job" rows="4" placeholder="What, how big, which finish, and where"></textarea></label><button class="btn w" type="submit">Send the job</button><p class="note w" id="note" role="status"></p></form>
+ <address><a class="num" href="tel:+15097500011">509 750 0011</a><p id="open">Monday to Friday 6 am to 5 pm. Saturday 8 am to noon. Closed Sunday.</p><p>3426 Citation Rd. NE Suite #5<br>Moses Lake, WA 98837</p><p><a class="mail" href="mailto:javieralvarado@mudslingersconcretellc.com">javieralvarado@mudslingersconcretellc.com</a></p><p>The same number is on WhatsApp. <a href="https://wa.me/15097500011" rel="noopener">Message us there</a></p></address>
+</section>
+</main>
+<footer class="foot"><p>Mudslingers Concrete LLC, Moses Lake, Washington. Licensed and insured.</p><p><a href="how-we-pour/">How we pour</a><a href="about/">About</a><a href="https://www.facebook.com/Mudslingers-Concrete-LLC-108147924843059/" rel="noopener">Facebook</a></p></footer>
+<div class="bar" id="bar"><a class="btn" href="tel:+15097500011">Call</a><a class="btn line" href="#plan">Plan a slab</a></div>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script><script defer src="assets/sling.js"></script><script defer src="assets/site.js"></script>
+</body>
+</html>
